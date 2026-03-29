@@ -1,21 +1,21 @@
 from manager import *
 import getpass
 
-# Load encryption key
+
 key = load_key()
 fernet = Fernet(key)
 
 MASTER_PASSWORD = "admin123"
 
 
-# ---------------- MAIN FUNCTIONS ----------------
+
 
 def check_master():
     pwd = getpass.getpass("Enter Master Password: ")
     if pwd != MASTER_PASSWORD:
-        print("❌ Incorrect master password!")
+        print(" Incorrect master password!")
         exit()
-    print("✔ Access Granted\n")
+    print(" Access Granted\n")
 
 
 def add_password():
@@ -32,7 +32,7 @@ def add_password():
     }
     save_database(db)
 
-    print("✔ Password saved securely!\n")
+    print(" Password saved securely!\n")
 
 
 def view_passwords():
@@ -87,7 +87,7 @@ def menu():
         elif choice == "3":
             search_password()
         elif choice == "4":
-            print("Bye 👋")
+            print("Bye ")
             break
         else:
             print("Invalid choice!\n")

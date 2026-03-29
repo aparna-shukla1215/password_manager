@@ -6,7 +6,6 @@ DB_FILE = "database.json"
 KEY_FILE = "key.key"
 
 
-# ---------------- KEY HANDLING ----------------
 
 def load_key():
     """Load or create encryption key."""
@@ -20,7 +19,7 @@ def load_key():
         return f.read()
 
 
-# ---------------- ENCRYPTION FUNCTIONS ----------------
+
 
 def encrypt(text, fernet):
     """Encrypt plain text."""
@@ -32,7 +31,7 @@ def decrypt(token, fernet):
     return fernet.decrypt(token.encode()).decode()
 
 
-# ---------------- DATABASE FUNCTIONS ----------------
+
 
 def load_database():
     """Load the password database."""
